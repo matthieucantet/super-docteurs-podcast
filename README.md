@@ -1,6 +1,6 @@
-# Dr Matthieu Cantet — prépublication
-Copie autonome pour une branche de travail. Ne pas superposer à l’ancien src/pages/index.astro. Remplacer src et public sur une branche dédiée, conserver main et le déploiement actuel. Ne pas publier de coordonnées privées dans un dépôt public.
+# Dr Matthieu Cantet
+Le projet Cloudflare Pages matthieucantet utilise la branche refonte-matthieu-cantet. La branche main reste liée à Super Docteurs.
 Node 22.12+ ou 24. npm ci puis npm run build. Cloudflare Pages : sortie dist, sans répertoire racine supplémentaire. Prévisualisation locale : npm run preview.
-La page src/pages/mentions-legales.html est un projet. Éditeur et siège confirmés. Avant publication, prévoir une ligne dédiée à HEYDOC, sans numéro personnel, et vérifier la TVA, les conditions de traitement des données et l’hébergeur effectif. Retirer les textes provisoires et relire le résultat. Vérifier les autorisations relatives aux marques.
-La préversion reste noindex. Créer un projet Pages distinct relié à la future branche de production main. Vérifier le domaine cible et www avant le lancement. Uniquement dans le contexte production du NOUVEAU projet, définir SITE_PUBLIC=oui sur main puis reconstruire. Vérifier les URL canoniques et robots.txt. Le script refuse les mentions non complétées en mode public.
+Ne pas publier de coordonnées privées. Prévoir une ligne dédiée à HEYDOC pour les mentions légales.
+seo.mjs vérifie la branche et le domaine de déploiement CF_PAGES_URL du projet. Les autres builds restent en noindex. Pour bloquer temporairement l’indexation, définir SITE_PUBLIC=non et reconstruire. Les mentions légales restent accessibles hors sitemap avec noindex.
 Après vérification HTTPS sur matthieucantet.com, rediriger en 301 les anciens domaines nu et www vers le nouveau domaine en préservant les paramètres et le chemin, après inventaire des anciennes URL. Tester les anciennes ancres. Déclarer le changement dans Search Console et soumettre /sitemap.xml. Garder les redirections au moins un an.
