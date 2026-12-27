@@ -1,46 +1,6 @@
-# Super Docteurs
-
-Site du podcast Super Docteurs, construit avec Astro.
-
-## Développement
-
-```sh
-npm install
-npm run dev
-```
-
-Le site local est disponible sur `http://localhost:4321`.
-
-## Production
-
-```sh
-npm run build
-```
-
-Astro génère le site statique dans `dist/`.
-
-## Déploiement Cloudflare Pages
-
-1. Crée un dépôt GitHub vide nommé `super-docteurs-podcast`.
-2. Ajoute ce dépôt comme remote puis envoie la branche principale :
-
-```sh
-git remote add origin https://github.com/VOTRE_COMPTE/super-docteurs-podcast.git
-git branch -M main
-git add .
-git commit -m "Initialise le site Super Docteurs"
-git push -u origin main
-```
-
-3. Dans Cloudflare, ouvre **Workers & Pages**, puis **Create application** et **Pages**.
-4. Connecte le dépôt GitHub `super-docteurs-podcast`.
-5. Utilise ces réglages :
-
-| Réglage | Valeur |
-| --- | --- |
-| Framework preset | Astro |
-| Build command | `npm run build` |
-| Build output directory | `dist` |
-| Node.js version | `22` |
-
-Cloudflare Pages créera un déploiement de production à chaque push sur `main` et une URL de prévisualisation pour chaque pull request.
+# Dr Matthieu Cantet — prépublication
+Copie autonome pour une branche de travail. Ne pas superposer à l’ancien src/pages/index.astro. Remplacer src et public sur une branche dédiée, conserver main et le déploiement actuel. Ne pas publier de coordonnées privées dans un dépôt public.
+Node 22.12+ ou 24. npm ci puis npm run build. Cloudflare Pages : sortie dist, sans répertoire racine supplémentaire. Prévisualisation locale : npm run preview.
+La page src/pages/mentions-legales.html est un projet. Éditeur et siège confirmés. Avant publication, prévoir une ligne dédiée à HEYDOC, sans numéro personnel, et vérifier la TVA, les conditions de traitement des données et l’hébergeur effectif. Retirer les textes provisoires et relire le résultat. Vérifier les autorisations relatives aux marques.
+La préversion reste noindex. Créer un projet Pages distinct relié à la future branche de production main. Vérifier le domaine cible et www avant le lancement. Uniquement dans le contexte production du NOUVEAU projet, définir SITE_PUBLIC=oui sur main puis reconstruire. Vérifier les URL canoniques et robots.txt. Le script refuse les mentions non complétées en mode public.
+Après vérification HTTPS sur matthieucantet.com, rediriger en 301 les anciens domaines nu et www vers le nouveau domaine en préservant les paramètres et le chemin, après inventaire des anciennes URL. Tester les anciennes ancres. Déclarer le changement dans Search Console et soumettre /sitemap.xml. Garder les redirections au moins un an.
